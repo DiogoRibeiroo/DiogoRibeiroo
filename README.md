@@ -2,7 +2,7 @@
 
 Estudante de Engenharia de Computação na UFPel, em Pelotas (RS). Faço projetos que trocam trabalho manual por software, com foco em automação, dados e agentes de IA.
 
-Uso agentes de IA em todos os projetos, do planejamento à revisão do código.
+Tenho experiência prática com agentes de IA, do planejamento à revisão do código.
 
 ## Projetos
 

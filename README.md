@@ -33,7 +33,7 @@ Python, pandas, scikit-learn, LightGBM e Streamlit
 ## Pesquisa e extensão
 
 - **PET-Saúde Digital**, bolsista desde 2025: desenvolvo uma aplicação local com IA para transcrever prontuários manuscritos, com revisão humana. O código é fechado.
-- **Projeto Q-Flex**, pesquisador voluntário desde 2025: computação quântica, aprendizado de máquina e criptografia.
+- **Projeto Q-Flex**, pesquisador voluntário desde 2025: computação quântica, aprendizado de máquina e criptografia. Artigos publicados em 2026: classificadores quânticos ([ERAMIA-RS](https://doi.org/10.5753/eramiars.2026.35498)) e lógica fuzzy quântica para decisão de crédito ([ENIAC](https://doi.org/10.5753/eniac.2026.30945)).
 
 ## Ferramentas
 

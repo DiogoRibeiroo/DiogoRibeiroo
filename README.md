@@ -8,7 +8,7 @@ Estudante de Engenharia de Computação na UFPel, em Pelotas (RS). Faço projeto
 
 App de emergência climática para moradores, com painel para a Defesa Civil. Ficou em **1º lugar entre 10 equipes no HackaPel 2026**, feito em 36 horas por uma equipe de cinco pessoas. Participei da concepção, implementei o back-end, publiquei na Cloudflare e gerei as versões para iPhone (PWA) e Android.
 
-Node.js, JavaScript e Cloudflare Workers · [site do app](https://sos.pelotas.workers.dev) · [notícia](https://www.radiocom.org.br/2026/12/15/plataforma-de-orientacao-em-desastres-climaticos-vence-maratona-de-tecnologia/)
+Node.js, JavaScript e Cloudflare Workers · [site do app](https://sos.pelotas.workers.dev) · [notícia na GZH](https://gauchazh.clicrbs.com.br/zona-sul/ciencia/noticia/2026/12/aplicativo-criado-em-maratona-de-tecnologia-permite-consultar-alertas-mesmo-sem-internet-cmxorko2d00in017fi5oqlrne.html)
 
 ### [Order Intake](https://github.com/DiogoRibeiroo/sacomp-26-mlm-workshop)
 
